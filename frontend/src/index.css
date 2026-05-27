@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans transition-colors duration-200 antialiased;
+  }
+}
+
+/* Glassmorphic card styling utilities */
+.glass-card {
+  background: rgba(22, 28, 42, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-505/20 rounded-full hover:bg-brand-505/40 transition-colors duration-300;
+}
+
+/* Smooth background transitions */
+.bg-transition {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dashboard status progress bars */
+.progress-bar-glow {
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.5);
+}
+
+/* Neon glow for specific states */
+.glow-high {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.15);
+}
+.glow-medium {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
+}
+.glow-low {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+}
